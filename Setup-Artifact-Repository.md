@@ -1,5 +1,3 @@
-# Setup Artifact Repository
-
 ## Requirements
 
 -   Git-based Source control system (this wiki assumes GitLab)

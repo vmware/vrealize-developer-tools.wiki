@@ -1,5 +1,3 @@
-# Setup Developer Workstation
-
 This page describes how to consigure a vRealize engineer development machine to work with **vRealize Development Tools**.
 
 # Install and Configure

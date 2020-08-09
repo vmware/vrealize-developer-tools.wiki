@@ -1,5 +1,3 @@
-# Using the Bundle Installer
-
 Before you continue with this section validate that all of the [prerequisites](./Setup-Developer-Workstation.md) are met.
 
 # Use

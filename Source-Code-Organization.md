@@ -1,5 +1,3 @@
-# Source Code Organization
-
 vRealize Developer Tools consists of an extension for Visual Studio Code and a set of Node.js and Maven command line tools.
 
 ## Layers
